@@ -1,0 +1,348 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\formularios\\frmadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:formularios\\frmadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\formularios\\frmadmin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:formularios\\frmadmin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\formularios\\frmadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:formularios\\frmadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\frmmiperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:frmmiperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\frmmiperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:frmmiperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\frmmiperfil.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:frmmiperfil.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\formularios\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:formularios\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\formularios\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:formularios\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\clases\\usuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:clases\\usuariodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\formularios\\frmrecuperarcontrase\u00F1a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:formularios\\frmrecuperarcontrase\u00F1a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\formularios\\frmrecuperarcontrase\u00F1a.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:formularios\\frmrecuperarcontrase\u00F1a.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\formularios\\frmprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:formularios\\frmprincipal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\frminiciosesion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:frminiciosesion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\clases\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:clases\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\frminiciosesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:frminiciosesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frminiciosesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:frminiciosesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\formularios\\frmrecuperarcontrase\u00F1a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:formularios\\frmrecuperarcontrase\u00F1a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\sistemausuarios.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:sistemausuarios.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|c:\\users\\tobic\\source\\repos\\sistemausuarios\\clases\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FD5A64-66FA-4725-840A-E1D21DD7DE30}|SistemaUsuarios.csproj|solutionrelative:clases\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmAdmin.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmAdmin.Designer.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmAdmin.Designer.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmAdmin.Designer.cs",
+              "RelativeToolTip": "Formularios\\frmAdmin.Designer.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAADwv5oAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T20:06:58.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmAdmin.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmAdmin.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmAdmin.cs",
+              "RelativeToolTip": "Formularios\\frmAdmin.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvzcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:38:24.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmAdmin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmAdmin.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmAdmin.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmAdmin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\frmAdmin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T17:31:10.165Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T03:37:38.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmPrincipal.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmPrincipal.Designer.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmPrincipal.Designer.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmPrincipal.Designer.cs",
+              "RelativeToolTip": "Formularios\\frmPrincipal.Designer.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAlwE0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T02:50:56.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmRecuperarContrase\u00F1a.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmRecuperarContrase\u00F1a.Designer.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmRecuperarContrase\u00F1a.Designer.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmRecuperarContrase\u00F1a.Designer.cs",
+              "RelativeToolTip": "Formularios\\frmRecuperarContrase\u00F1a.Designer.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAlwH8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T01:46:12.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmRecuperarContrase\u00F1a.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmRecuperarContrase\u00F1a.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmRecuperarContrase\u00F1a.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmRecuperarContrase\u00F1a.cs",
+              "RelativeToolTip": "Formularios\\frmRecuperarContrase\u00F1a.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAwwHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T01:04:55.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmRecuperarContrase\u00F1a.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmRecuperarContrase\u00F1a.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmRecuperarContrase\u00F1a.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmRecuperarContrase\u00F1a.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\frmRecuperarContrase\u00F1a.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T01:01:23.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmMiPerfil.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frmMiPerfil.Designer.cs",
+              "RelativeDocumentMoniker": "frmMiPerfil.Designer.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frmMiPerfil.Designer.cs",
+              "RelativeToolTip": "frmMiPerfil.Designer.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAswCsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T23:41:35.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmMiPerfil.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frmMiPerfil.cs",
+              "RelativeDocumentMoniker": "frmMiPerfil.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frmMiPerfil.cs",
+              "RelativeToolTip": "frmMiPerfil.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADwv0gAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T23:36:48.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmMiPerfil.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frmMiPerfil.cs",
+              "RelativeDocumentMoniker": "frmMiPerfil.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frmMiPerfil.cs [Dise\u00F1o]",
+              "RelativeToolTip": "frmMiPerfil.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T23:31:49.539Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmPrincipal.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmPrincipal.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmPrincipal.cs",
+              "RelativeToolTip": "Formularios\\frmPrincipal.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAkwOwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T23:20:19.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmPrincipal.cs",
+              "RelativeDocumentMoniker": "Formularios\\frmPrincipal.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Formularios\\frmPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\frmPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:36:28.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmInicioSesion.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frmInicioSesion.Designer.cs",
+              "RelativeDocumentMoniker": "frmInicioSesion.Designer.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frmInicioSesion.Designer.cs",
+              "RelativeToolTip": "frmInicioSesion.Designer.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAwwFgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:28:45.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsuarioDAL.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Clases\\UsuarioDAL.cs",
+              "RelativeDocumentMoniker": "Clases\\UsuarioDAL.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Clases\\UsuarioDAL.cs",
+              "RelativeToolTip": "Clases\\UsuarioDAL.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAswM8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:10:26.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Clases\\Usuario.cs",
+              "RelativeDocumentMoniker": "Clases\\Usuario.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Clases\\Usuario.cs",
+              "RelativeToolTip": "Clases\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T21:08:30.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmInicioSesion.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frmInicioSesion.cs",
+              "RelativeDocumentMoniker": "frmInicioSesion.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frmInicioSesion.cs",
+              "RelativeToolTip": "frmInicioSesion.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:35:58.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ConexionBD.cs",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Clases\\ConexionBD.cs",
+              "RelativeDocumentMoniker": "Clases\\ConexionBD.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\Clases\\ConexionBD.cs",
+              "RelativeToolTip": "Clases\\ConexionBD.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwB8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:20:19.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SistemaUsuarios.csproj",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\SistemaUsuarios.csproj",
+              "RelativeDocumentMoniker": "SistemaUsuarios.csproj",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\SistemaUsuarios.csproj",
+              "RelativeToolTip": "SistemaUsuarios.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-26T20:12:42.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmInicioSesion.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frmInicioSesion.cs",
+              "RelativeDocumentMoniker": "frmInicioSesion.cs",
+              "ToolTip": "C:\\Users\\tobic\\source\\repos\\SistemaUsuarios\\frmInicioSesion.cs [Dise\u00F1o]",
+              "RelativeToolTip": "frmInicioSesion.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T19:59:54.281Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
